@@ -37,6 +37,7 @@ footer{text-align:center;color:#666;font-size:11px;padding-top:25px}
 <section class="card form-card"><h2>تأكيد التحويل</h2><p class="sub">اكتب رقم الواتساب وارفع صورة التحويل عشان نراجع الطلب.</p>
 <form id="orderForm" method="POST" enctype="multipart/form-data">
 <div class="field"><label for="phone">رقم الواتساب</label><input id="phone" name="رقم الواتساب" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" required></div>
+<div class="field"><label for="senderPhone">رقم المحفظة المحوَّل منها</label><input id="senderPhone" name="رقم المحفظة المحوَّل منها" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" required></div>
 <div class="field"><label for="proof">اسكرين التحويل</label><input id="proof" name="اسكرين التحويل" type="file" accept="image/*" required><div class="hint">ارفع صورة واضحة للتحويل (JPG أو PNG).</div></div>
 <button class="submit" type="submit">إرسال الطلب</button>
 </form><p id="formStatus" class="success" role="status" aria-live="polite"></p>
