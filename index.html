@@ -48,5 +48,5 @@ footer{text-align:center;color:#666;font-size:11px;padding-top:25px}
 </form><p class="notice">بعد الإرسال سنتواصل معك عالواتساب.</p>
 </section><footer>ACTIVE · الاشتراكات الرقمية</footer></main>
 <script>
-function copyNumber(){const n='011054846815';if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(n).then(()=>alert('تم نسخ رقم التحويل'));}else{const t=document.createElement('textarea');t.value=n;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();alert('تم نسخ رقم التحويل');}}
+function copyNumber(){const n='011054846815';const b=document.querySelector('.copy');const done=()=>{b.textContent='تم النسخ';b.disabled=true;setTimeout(()=>{b.textContent='نسخ الرقم';b.disabled=false;},2000);};if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(n).then(done).catch(()=>fallbackCopy(n,done));}else{fallbackCopy(n,done);}}function fallbackCopy(n,done){const t=document.createElement('textarea');t.value=n;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{if(document.execCommand('copy'))done();}finally{t.remove();}}
 </script></body></html>
